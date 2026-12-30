@@ -1,0 +1,133 @@
+body {
+  background: #ffffff;
+  color: #000080;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 17px;
+  line-height: 1.55;
+  margin: 0;
+  padding: 36px 20px 48px;
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+h1.site-title {
+  text-align: center;
+  font-size: 38px;
+  letter-spacing: 0.04em;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+h1.site-title .initial {
+  font-size: 46px;
+}
+
+.subtitle,
+.place,
+.footer {
+  text-align: center;
+}
+
+.subtitle {
+  font-size: 18px;
+  margin: 10px 0 4px;
+}
+
+.place {
+  font-size: 14px;
+  margin: 0;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #9a9a9a;
+  border-bottom: 1px solid #eeeeee;
+  margin: 22px 0;
+}
+
+.index {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 48px;
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.index ul,
+.plain-list {
+  margin: 0;
+  padding-left: 22px;
+}
+
+.index li,
+.plain-list li {
+  margin-bottom: 14px;
+}
+
+a {
+  color: #800080;
+}
+
+a:visited {
+  color: #c00000;
+}
+
+.updated {
+  display: block;
+  font-size: 12px;
+  margin-top: 2px;
+}
+
+.quote {
+  max-width: 640px;
+  margin: 0 auto;
+  text-align: center;
+  font-style: italic;
+}
+
+.reading {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.reading h1 {
+  font-size: 32px;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.meta {
+  text-align: center;
+  font-size: 14px;
+}
+
+.back {
+  text-align: center;
+  font-size: 14px;
+}
+
+.footer {
+  font-size: 13px;
+}
+
+@media (max-width: 640px) {
+  body {
+    font-size: 16px;
+    padding: 28px 18px 40px;
+  }
+
+  h1.site-title {
+    font-size: 27px;
+  }
+
+  h1.site-title .initial {
+    font-size: 33px;
+  }
+
+  .index {
+    grid-template-columns: 1fr;
+  }
+}
